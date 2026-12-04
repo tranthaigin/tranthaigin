@@ -1,9 +1,9 @@
 {
   "username": "tranthaigin",
   "source": "GitHub GraphQL contributionCalendar",
-  "fetched_at": "2026-12-02T22:47:23.259592+00:00",
+  "fetched_at": "2026-12-04T02:02:16.890347+00:00",
   "calendar": {
-    "totalContributions": 1383,
+    "totalContributions": 1354,
     "weeks": [
       {
         "contributionDays": [
@@ -619,7 +619,7 @@
           },
           {
             "date": "2026-03-03",
-            "contributionCount": 7,
+            "contributionCount": 3,
             "contributionLevel": "FIRST_QUARTILE",
             "weekday": 2
           },
@@ -1999,14 +1999,14 @@
           },
           {
             "date": "2026-09-29",
-            "contributionCount": 3,
+            "contributionCount": 2,
             "contributionLevel": "FIRST_QUARTILE",
             "weekday": 2
           },
           {
             "date": "2026-09-30",
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
             "weekday": 3
           },
           {
@@ -2051,8 +2051,8 @@
           },
           {
             "date": "2026-10-07",
-            "contributionCount": 8,
-            "contributionLevel": "FIRST_QUARTILE",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
             "weekday": 3
           },
           {
@@ -2091,8 +2091,8 @@
           },
           {
             "date": "2026-10-13",
-            "contributionCount": 2,
-            "contributionLevel": "FIRST_QUARTILE",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
             "weekday": 2
           },
           {
@@ -2177,31 +2177,31 @@
           },
           {
             "date": "2026-10-26",
-            "contributionCount": 10,
+            "contributionCount": 8,
             "contributionLevel": "FIRST_QUARTILE",
             "weekday": 1
           },
           {
             "date": "2026-10-27",
-            "contributionCount": 14,
-            "contributionLevel": "SECOND_QUARTILE",
+            "contributionCount": 1,
+            "contributionLevel": "FIRST_QUARTILE",
             "weekday": 2
           },
           {
             "date": "2026-10-28",
-            "contributionCount": 4,
+            "contributionCount": 3,
             "contributionLevel": "FIRST_QUARTILE",
             "weekday": 3
           },
           {
             "date": "2026-10-29",
-            "contributionCount": 74,
+            "contributionCount": 73,
             "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 4
           },
           {
             "date": "2026-10-30",
-            "contributionCount": 49,
+            "contributionCount": 47,
             "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 5
           },
@@ -2217,7 +2217,7 @@
         "contributionDays": [
           {
             "date": "2026-11-01",
-            "contributionCount": 48,
+            "contributionCount": 44,
             "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 0
           },
@@ -2229,13 +2229,13 @@
           },
           {
             "date": "2026-11-03",
-            "contributionCount": 36,
+            "contributionCount": 33,
             "contributionLevel": "THIRD_QUARTILE",
             "weekday": 2
           },
           {
             "date": "2026-11-04",
-            "contributionCount": 53,
+            "contributionCount": 50,
             "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 3
           },
@@ -2254,7 +2254,7 @@
           {
             "date": "2026-11-07",
             "contributionCount": 38,
-            "contributionLevel": "THIRD_QUARTILE",
+            "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 6
           }
         ]
@@ -2310,7 +2310,7 @@
           {
             "date": "2026-11-15",
             "contributionCount": 39,
-            "contributionLevel": "THIRD_QUARTILE",
+            "contributionLevel": "FOURTH_QUARTILE",
             "weekday": 0
           },
           {
@@ -2422,6 +2422,18 @@
             "contributionCount": 11,
             "contributionLevel": "FIRST_QUARTILE",
             "weekday": 3
+          },
+          {
+            "date": "2026-12-03",
+            "contributionCount": 11,
+            "contributionLevel": "FIRST_QUARTILE",
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-04",
+            "contributionCount": 5,
+            "contributionLevel": "FIRST_QUARTILE",
+            "weekday": 5
           }
         ]
       }
